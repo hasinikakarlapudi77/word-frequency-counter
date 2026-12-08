@@ -43,7 +43,13 @@ Run the following command:
 python word_frequency_counter.py
 
 Enter your paragraph when prompted to see the word frequency results.
+### Sample Output 1
 
+![Word Frequency Output](word_frequency_output.png)
+
+### Sample Output 2
+
+![Additional Test Output](word_frequency_test2.png)
 🎯 Project Objective
 
 The objective of this project is to understand Python string processing, word counting, data analysis, and graphical visualization.
